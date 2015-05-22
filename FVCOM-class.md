@@ -2,13 +2,20 @@ Description:
 ------------
   A class/structure for FVCOM data.
   Functionality structured as follows:
-            -Data. = raw netcdf file data  \
-            -Variables. = fvcom variables and quantities \
+            -Data. = raw netcdf file data
+
+            -Variables. = fvcom variables and quantities
+
             -Grid. = fvcom grid data
+
             -History = Quality Control metadata
+
             -Utils2D. = set of useful functions and methods for 2D and 3D runs
+
             -Utils3D. = set of useful functions and methods for 3D runs
+
             -Plots. = plotting functions
+
             -Save_as = "save as" methods
 
 Inputs:
