@@ -2,6 +2,7 @@ Description:
 ------------
   A class/structure for FVCOM data.
   Functionality structured as follows:
+
             -Data. = raw netcdf file data
 
             -Variables. = fvcom variables and quantities
